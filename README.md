@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/tomriddles_diary_banner.png" alt="TomRiddlesDiary — AI RAG Chatbot" width="100%"/>
+
 # 📖 TomRiddleDiary
 
 **A local-first, intelligent RAG chatbot for querying PDF documents using LLMs**
@@ -259,6 +261,8 @@ pip install -r requirements.txt
 
 ```
 TomRiddleDiary/
+├── assets/
+│   └── tomriddles_diary_banner.png  # Project banner
 ├── main.py              # CLI entrypoint
 ├── config.py            # Constants and environment variables
 ├── preprocessing.py     # PDF reading, OCR, chapter detection, chunking, corpus metadata
@@ -271,9 +275,3 @@ TomRiddleDiary/
 ├── chat_logs/           # Auto-created on first export
 └── corpus_meta.json     # Auto-created after first ingestion
 ```
-
----
-
-## License
-
-MIT License. See [LICENSE](LICENSE) for details.
